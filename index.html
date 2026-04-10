@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bible Research Tool Prototype</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="phone-shell">
+    <header class="topbar">
+      <div class="menu">☰</div>
+      <div class="title">Bible Research Tool</div>
+      <div class="icons">⌕ ⊚</div>
+    </header>
+
+    <main class="app">
+      <section class="verse-card">
+        <div class="ref-row">
+          <h1>John 1:18</h1>
+          <button id="speakBtn" class="ghost">Eve Read</button>
+        </div>
+        <p class="verse" id="verseText"></p>
+
+        <div class="filter-block">
+          <div class="filter-header">
+            <strong>Variant Filters</strong>
+            <div class="filter-actions">
+              <button id="showAllBtn">Show All</button>
+              <button id="showNoneBtn">Show None</button>
+            </div>
+          </div>
+          <div id="filters" class="filters"></div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-title">Variant Info</div>
+          <div id="variantInfo" class="panel-body muted">Tap a highlighted variant to inspect sources, impact, and timeline.</div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-title">Moses: Attributed Quotes</div>
+          <div id="quotesPanel" class="panel-body"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-title">Strong’s Concordance</div>
+          <div id="strongsPanel" class="panel-body"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-title">Variant Timeline</div>
+          <div id="timelinePanel" class="panel-body"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
